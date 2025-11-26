@@ -1,0 +1,22 @@
+# Ignore Java class files
+*.class
+
+# Ignore log files
+*.log
+
+# Ignore build folders
+/build/
+/out/
+
+# Ignore IDE settings
+.idea/
+*.iml
+*.vscode/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+#ignore jar file
+WebContent/WEB-INF/lib/javax.servlet-api-4.0.1.jar
+WebContent/WEB-INF/lib/myApp.jar
